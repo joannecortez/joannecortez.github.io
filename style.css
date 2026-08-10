@@ -209,6 +209,34 @@ h1 em, h2 span { color: var(--pink); font-style: normal; }
 .profile-bottom strong { font: 800 20px "Manrope"; color: var(--text); letter-spacing: -.05em; }
 .profile-bottom span { font: 10px "DM Mono"; }
 
+.profile-photo-wrap {
+  position: absolute;
+  inset: 58px 20px 74px;
+  overflow: hidden;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 248, 241, .18);
+  background: var(--surface-2);
+}
+
+.profile-photo-wrap::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgba(16, 10, 15, .04), rgba(16, 10, 15, .36)),
+    linear-gradient(90deg, rgba(211, 12, 123, .24), transparent 46%, rgba(162, 173, 145, .18));
+  pointer-events: none;
+}
+
+.profile-photo {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: 42% 48%;
+  filter: saturate(1.04) contrast(1.02);
+}
+
 .monogram {
   font-size: 170px;
   line-height: 1;
@@ -736,6 +764,7 @@ footer {
   .hero > * { min-width: 0; }
   .hero-visual { min-height: 390px; }
   .profile-card { width: 270px; }
+  .profile-photo-wrap { inset: 52px 16px 70px; }
   .monogram { font-size: 125px; }
   .about-grid, .skills-layout { grid-template-columns: 1fr; gap: 45px; }
   .section-heading { display: block; }
