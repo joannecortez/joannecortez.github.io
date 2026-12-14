@@ -645,8 +645,10 @@ h2 {
 }
 
 .trend-metrics span {
+  display: block;
   color: var(--muted);
   font: 9px "DM Mono", monospace;
+  overflow-wrap: anywhere;
 }
 
 .trend-conclusion {
@@ -1026,12 +1028,6 @@ h2 {
   text-transform: uppercase;
 }
 
-.skill-note {
-  color: var(--muted);
-  font-size: 11px;
-  line-height: 1.7;
-}
-
 .milestone-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -1148,6 +1144,7 @@ footer {
   .trend-case { grid-template-columns: 1fr; }
   .trend-case .project-thumb { height: 420px; min-height: 0; }
   .trend-case-info { gap: 16px; padding: 24px; }
+  .trend-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .project-card.featured { grid-column: span 1; }
   .project-card.featured .project-thumb, .project-thumb { height: 390px; }
   .project-art, .featured .project-art { height: 280px; }
