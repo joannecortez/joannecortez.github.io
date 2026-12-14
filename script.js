@@ -13,6 +13,38 @@ if (printButton) {
   printButton.addEventListener('click', () => window.print());
 }
 
+const postCarousel = document.querySelector('#run-post-carousel');
+if (postCarousel) {
+  const carouselWrapper = postCarousel.closest('.post-carousel');
+  const carouselControls = Array.from(carouselWrapper.querySelectorAll('[data-carousel-direction]'));
+  const firstSlide = postCarousel.querySelector('.post-slide');
+
+  const updateCarouselControls = () => {
+    const maxScroll = postCarousel.scrollWidth - postCarousel.clientWidth;
+    carouselControls.forEach(button => {
+      const direction = Number(button.dataset.carouselDirection);
+      button.disabled = direction < 0
+        ? postCarousel.scrollLeft <= 1
+        : postCarousel.scrollLeft >= maxScroll - 1;
+    });
+  };
+
+  carouselControls.forEach(button => {
+    button.addEventListener('click', () => {
+      const direction = Number(button.dataset.carouselDirection);
+      const gap = parseFloat(getComputedStyle(postCarousel).columnGap) || 0;
+      postCarousel.scrollBy({
+        left: direction * (firstSlide.getBoundingClientRect().width + gap) * 2,
+        behavior: 'smooth'
+      });
+    });
+  });
+
+  postCarousel.addEventListener('scroll', updateCarouselControls, { passive: true });
+  window.addEventListener('resize', updateCarouselControls);
+  updateCarouselControls();
+}
+
 const observer = new IntersectionObserver((entries) => {
   entries.forEach(entry => {
     if (entry.isIntersecting) entry.target.classList.add('visible');
