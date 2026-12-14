@@ -8,6 +8,11 @@ document.querySelectorAll('a[href^="#"]').forEach(link => {
   });
 });
 
+const printButton = document.querySelector('#print-portfolio');
+if (printButton) {
+  printButton.addEventListener('click', () => window.print());
+}
+
 const observer = new IntersectionObserver((entries) => {
   entries.forEach(entry => {
     if (entry.isIntersecting) entry.target.classList.add('visible');

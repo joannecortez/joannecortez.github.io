@@ -11,9 +11,14 @@ Site estático pronto para GitHub Pages.
 5. Escolha a branch `main` e a pasta `/ (root)`.
 6. Salve e aguarde o GitHub gerar o endereço do site.
 
-## Personalizações recomendadas
+## Portfólio e exportação
 
-- Trocar os blocos visuais abstratos por fotos reais de campanhas, eventos e bastidores.
-- Adicionar links para LinkedIn e Instagram.
-- Inserir resultados/métricas de cases quando houver números aprovados para divulgação.
-- Adicionar uma página ou seção com cases detalhados.
+- O botão **Salvar como PDF** abre a impressão do navegador. Selecione **Salvar como PDF** como destino.
+- As seis amostras estão organizadas com contexto, objetivo, execução e contribuição descrita no material disponível.
+- Indicadores quantitativos não foram incluídos porque não há números, períodos ou fontes de dados no material recebido. Adicione somente resultados reais, validados e autorizados para divulgação.
+
+## Informações que ainda podem ser acrescentadas
+
+- URL do LinkedIn.
+- Ferramentas específicas utilizadas em Adobe e analytics, caso sejam relevantes.
+- Certificações e experiências profissionais anteriores que Joanne queira destacar.
